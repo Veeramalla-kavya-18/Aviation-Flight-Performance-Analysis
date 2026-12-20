@@ -1,0 +1,3 @@
+USE Flight_Operations_Intelligence;
+
+DESCRIBE flights_staging;
