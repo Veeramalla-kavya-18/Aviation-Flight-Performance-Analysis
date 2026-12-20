@@ -24,10 +24,12 @@ The primary objective is to transform large-scale flight data into meaningful in
 ## 📊 Dataset Information
 
 - **Dataset:** Flight Delay Dataset (2018–2022)
-- **Source:** Kaggle – robikscube
+- **Source:** [Kaggle – Flight Delay Dataset](https://www.kaggle.com/datasets/robikscube/flight-delay-dataset-20182022)
 - **Time Period:** January 2018 – July 2022
-- **Total Flight Records:** Approximately 29.19 million
-- **Data Format:** Parquet and CSV
+- **Records Analyzed:** Approximately 29.19 million
+- **Included in Repository:** Airlines.csv
+
+The five yearly Parquet files are not included in this repository because they exceed GitHub's regular file upload limit. They can be downloaded from the original Kaggle dataset.
 
 ## 🗄️ Database Design
 
@@ -49,7 +51,7 @@ The database structure and table relationships are represented in the ER diagram
 
 ## 🔍 SQL Analysis
 
-The project covers eight major business questions:
+The project addresses eight major business questions:
 
 1. **Year-wise Flight Volume:** Analyze the number of flights across different years.
 2. **Average Arrival Delay:** Identify airlines with the highest average arrival delays.
@@ -95,26 +97,25 @@ The project covers eight major business questions:
 ```text
 Aviation-Flight-Performance-Analysis/
 │
+├── Dataset/
+│   └── Airlines.csv
+│
+├── Presentation/
+│   └── SQL Unq PPT.pptx
+│
 ├── SQL_Scripts/
 │   └── SQL query files
 │
-├── Dataset/
-│   └── Flight datasets and airline reference data
-│
-├── Presentation/
-│   └── Project presentation
-│
 ├── aviation_ER_Diagram.mwb
 ├── aviation_ER_Diagram.mwb.png
-│
 └── README.md
 ```
 
 ## 📂 Project Files
 
-- **SQL_Scripts:** Contains SQL scripts used for database creation, data preparation, validation, and analysis.
-- **Dataset:** Contains the source datasets used in the project.
-- **Presentation:** Contains the project presentation explaining the methodology, analysis, and findings.
+- **SQL_Scripts:** Contains SQL scripts for database creation, data preparation, validation, and analysis.
+- **Dataset:** Contains the airline reference CSV file. The complete flight datasets are available through Kaggle.
+- **Presentation:** Contains the project presentation explaining the methodology, database design, analysis, and findings.
 - **ER Diagram:** Includes the editable MySQL Workbench model and its PNG representation.
 
 ## 🔗 Project Links
